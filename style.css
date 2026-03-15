@@ -1,0 +1,39 @@
+body {
+  border: 10px solid rgba(0, 0, 0, 0.557);
+  background-color: rgb(208, 201, 201) !important;
+  font-style: italic;
+  font-size: 50px;
+  border-radius: 8px;
+  width: 80%;
+  margin: 300px;
+  margin-left: 50px !important;
+}
+.main {
+  /* width: 60%; */
+  row-gap: 20px;
+  column-gap: 20px;
+  margin-right: 90px !important;
+  margin-left: 50px !important;
+  grid-template-columns: 2fr 2fr;
+  grid-template-rows: 2fr 2fr;
+  margin-bottom: 15px;
+  margin-top: 25px;
+}
+h1 {
+  text-shadow: 2px 2px yellowgreen;
+  text-align: center;
+}
+h2 {
+  text-shadow: 2px 2px yellowgreen;
+}
+button {
+  width: 30%;
+  cursor: pointer;
+  background-color: paleturquoise;
+  color: black;
+  border: none;
+  row-gap: 70px;
+  font-size: 16px;
+  padding: 12px 30px;
+  border-radius: 5px;
+}

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Stock Form</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1>STOCK REGISTRATION FORM</h1>
+    <div class="main">
+      <h2>Registrant Information</h2>
+      <div class="row">
+        <div class="col-6">
+          <label for="cusip">Name</label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Enter full name"
+          />
+        </div>
+        <div class="col-6">
+          <label for="inputEmail4" class="form-label">Email</label>
+          <input type="text" class="form-control" id="inputEmail4" />
+        </div>
+        <div class="col-6">
+          <label for="date" class="form-label">Date of Birth</label>
+          <input type="date" class="form-control" id="date" />
+        </div>
+        <div class="col-6">
+          <label for="TAX">Tax ID</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="cusip">Share Holder Type </label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="inputAddress" class="form-label">Address</label>
+          <input
+            type="text"
+            class="form-control"
+            id="inputAddress"
+            placeholder="1234 Main St"
+          />
+        </div>
+        <div class="col-6">
+          <label for="phone">Phone Number</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+
+      <h2>Company Information</h2>
+      <div class="row">
+        <div class="col">
+          <label for="name">Company Name</label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Enter Company name"
+            aria-label="name"
+          />
+        </div>
+        <div class="col">
+          <label fro="number">Registration Number</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <label for="email">Email</label>
+          <input type="text" class="form-control" placeholder="Enter Email" />
+        </div>
+        <div class="col">
+          <label for="Address"> Company Address</label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="street address"
+          />
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <label for="city">City</label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="street address"
+          />
+        </div>
+        <div class="col">
+          <label for="state">State/Province</label>
+          <input type="text" class="form-control" placeholder="province" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <label for="code">Postal Code</label>
+          <input type="text" class="form-control" />
+        </div>
+        <br /><br /><br />
+        <div class="col">
+          <label for="country">Country</label>
+          <select for="country" class="form-select">
+            <option>Select</option>
+            <option>Rwanda</option>
+            <option>Uganda</option>
+            <option>Kenya</option>
+            <option>Tanzania</option>
+            <option>Canada</option>
+            <option>Botswana</option>
+            <option>Zambia</option>
+            <option>Zimbabwe</option>
+            <option>South Africa</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-6">
+          <label for="price">Company Contact</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <h2>Stock and Certificate Information</h2>
+      <div class="row">
+        <div class="col-6">
+          <label for="Certificate">Certificate Number</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="stock">Stock Class</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="stock">Stock Type</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="shares">Number of Shares</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="share">Per value Per share</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="issue">Issue price per share</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="value">Total Value</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="cusip">CUSIP Number</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+
+      <h2>Transaction Details</h2>
+      <div class="row">
+        <div class="col-6">
+          <label for="purchase">Purchase Date</label>
+          <input type="date" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="price">Purchase Price</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="method">Payment Method</label>
+
+          <select for="form" class="form-select">
+            <option>Select</option>
+            <option>Bank</option>
+            <option>Cash</option>
+            <option>Mobile Money</option>
+          </select>
+        </div>
+        <div class="col-6">
+          <label for="trans">Transaction Reference</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="cusip">Broker Name</label>
+          <input type="text" class="form-control" />
+        </div>
+        <div class="col-6">
+          <label for="number">Broker Liscence Number</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+
+      <h2>Stock Rights and restrictions</h2>
+      <div class="row">
+        <div class="col-6">
+          <label for="type">Restriction Type</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="rights">Voting rights</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="divinded">Divinded Rights</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="transfer">Transfer Restrictions</label>
+          <input type="text" class="form-control" />
+        </div>
+
+        <div class="col-6">
+          <label for="conditions">Special Conditions</label>
+          <input type="text" class="form-control" />
+        </div>
+      </div>
+      <div class="main2">
+        <h2>Additional Information</h2>
+        <div class="row">
+          <div class="col-6">
+            <label for="purchase">Beneficial Owner</label>
+            <select for="class" class="form-select">
+              <option>Select</option>
+              <option>I am the beneficial owner</option>
+              <option>Someone else is the beneficial owner</option>
+            </select>
+          </div>
+
+          <div class="col-6">
+            <label for="price">Power of Attorney</label>
+            <select for="class" class="form-select">
+              <option>Select</option>
+              <option>No power of Attorney</option>
+              <option>Yes, acting under power of Attorney</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <h2>Description</h2>
+      <div class="col-12">
+        <div class="form-floating">
+          <div class="work">
+            <label for="floatingTextarea">Description</label>
+            <textarea
+              class="form-control"
+              placeholder="Leave a description"
+              id="floatingTextarea"
+            ></textarea>
+          </div>
+        </div>
+
+        <br /><br />
+
+        <button class="greenyellow" type="form">Register Form</button>
+      </div>
+
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+      ></script>
+    </div>
+  </body>
+</html>
